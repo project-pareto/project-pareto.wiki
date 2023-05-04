@@ -1,6 +1,6 @@
 # pandas recipes
 
-## Aggregating (sum, avg, etc) over index columns
+## Aggregating (sum, avg, etc) over multiindex fields
 
 ```py
 df.groupby(df.index.names).sum()
