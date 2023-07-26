@@ -2,3 +2,4 @@
 
 * [Jupyter How-Tos](https://github.com/project-pareto/project-pareto/wiki/howto-jupyter)
 * [Formatting with Black](https://github.com/project-pareto/project-pareto/wiki/black)
+* [Concepts/explanations](https://github.com/project-pareto/project-pareto/wiki/concepts)
