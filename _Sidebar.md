@@ -1,0 +1,3 @@
+# For developers
+
+* [Jupyter How-Tos](https://github.com/project-pareto/project-pareto/wiki/howto-jupyter)
