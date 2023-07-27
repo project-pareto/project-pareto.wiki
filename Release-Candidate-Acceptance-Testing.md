@@ -1,5 +1,3 @@
-## Release Candidate Acceptance Testing Checklist:
-
 **General PARETO Testing**
 
 * Confirm all tests on GitHub Actions Pass
