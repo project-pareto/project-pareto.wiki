@@ -6,7 +6,7 @@
 **Jupyter Notebook Testing**
 
 * All Jupyter notebooks should run without error (test locally)
-* Note:  Jupyter Notebooks are located in the [example directory](https://github.com/project-pareto/project-pareto/tree/main/pareto/examples)
+* Note:  Jupyter Notebooks are located in the ["Examples" directory](https://github.com/project-pareto/project-pareto/tree/main/pareto/examples)
 
 **PARETO UI Testing**
 
