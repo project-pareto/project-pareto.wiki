@@ -6,7 +6,7 @@ This is a tool that translates a set of plain text `.rst` ([reStructuredText](ht
 
 ## Building the documentation locally
 
-1. Clone the repository and create a 
+1. Clone the repository and create a Conda environment for development as per the [developer section of the Getting Started](https://pareto.readthedocs.io/en/latest/getting_started/index.html#core-dev) guide.
 2. Navigate to the local clone of the repository and activate the `pareto-dev` environment
   ```sh
   cd project-pareto
