@@ -134,3 +134,7 @@ if __name__ == '__main__':
     }
 ]
 ```
+
+### Looks like this page does it all:
+
+https://tooomm.github.io/github-release-stats/
